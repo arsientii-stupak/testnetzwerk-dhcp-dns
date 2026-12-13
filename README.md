@@ -130,4 +130,4 @@ Wenn der Ping auf die IP-Adresse funktioniert, aber nicht auf den Namen, liegt d
 
 Bei der Fehlersuche muss man die Ausgabe genau lesen. Mein Ping auf srv01 hat funktioniert, aber die Antwort kam von 127.0.1.1, also vom Client selbst. Und den Fehler in meiner Konfiguration habe ich erst im Log gefunden.
 
-Die beiden Diagramme (Netzwerkplan und DHCP-Ablauf) habe ich selbst mit draw.io gezeichnet. Dabei habe ich gelernt, dass ein Netzwerkplan zeigen muss, was worin läuft (Host → VirtualBox → VMs) und über welchen Adapter jede Verbindung geht.
+Die beiden Diagramme (Netzwerkplan und DHCP-Ablauf) habe ich selbst mit draw.io gezeichnet. Dabei habe ich gelernt, mit draw.io zu arbeiten: Symbole aus der Netzwerk-Bibliothek einfügen, Geräte mit Linien verbinden, Bereiche mit Rahmen gruppieren (Host → VirtualBox → VMs) und das Diagramm als PNG exportieren. Außerdem habe ich gelernt, dass ein Netzwerkplan zeigen muss, was worin läuft und über welchen Adapter jede Verbindung geht.
