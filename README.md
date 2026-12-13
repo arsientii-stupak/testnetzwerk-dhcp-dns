@@ -31,7 +31,7 @@ Das interne Netzwerk funktioniert wie ein Switch: Beide VMs sind daran angeschlo
 
 ## Was ich gemacht habe
 
-1. Netzwerkplan erstellt
+1. Netzwerkplan erstellt und mit draw.io gezeichnet
 2. Zwei VMs in VirtualBox erstellt und Ubuntu Server installiert
 3. Dem Server eine statische IP-Adresse gegeben
 4. DHCP und DNS mit dnsmasq eingerichtet
@@ -129,3 +129,5 @@ Der Client behält seine Adresse, solange die Lease gültig ist, auch wenn der D
 Wenn der Ping auf die IP-Adresse funktioniert, aber nicht auf den Namen, liegt das Problem beim DNS.
 
 Bei der Fehlersuche muss man die Ausgabe genau lesen. Mein Ping auf srv01 hat funktioniert, aber die Antwort kam von 127.0.1.1, also vom Client selbst. Und den Fehler in meiner Konfiguration habe ich erst im Log gefunden.
+
+Die beiden Diagramme (Netzwerkplan und DHCP-Ablauf) habe ich selbst mit draw.io gezeichnet. Dabei habe ich gelernt, dass ein Netzwerkplan zeigen muss, was worin läuft (Host → VirtualBox → VMs) und über welchen Adapter jede Verbindung geht.
